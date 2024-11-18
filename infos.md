@@ -76,4 +76,5 @@ Avvicinare le Giovani Reclute
 – Trova le nuove reclute, quelle più ambiziose o insoddisfatte, e comincia a influenzarle. Falle dubitare della lealtà di Thalia e convincile che, sotto la tua guida, avranno maggiori opportunità e protezione.
 Fissare il Primo Incontro tra la Taverna e Varlo
 – Quando Thalia è assente o occupata, organizza un incontro con un membro della nostra gang in una delle stanze private. Questo servirà da test per vedere quanto controllo hai realmente. Se qualcuno fa domande, digli che è un nuovo cliente importante.
-Queste sono solo le prime mosse, Lia. Se riuscirai a portarle a termine, Thalia comincerà a perdere il controllo senza neanche accorgersene, e noi saremo pronti ad agire 
+Queste sono solo le prime mosse, Lia. Se riuscirai a portarle a termine, Thalia comincerà a perdere il controllo senza neanche accorgersene, e noi saremo pronti ad agire al tuo fianco. Non fallire, o pagherai le conseguenze.
+Varlo
