@@ -119,3 +119,6 @@ Dal grembo scuro giunge il fragile germoglio,"
 "Nel cerchio invisibile, ciò che si disperde ritorna."
 "Per sei volte segui la danza, e nel settimo battito, il cuore troverà la sua luce."
 "Spezza il ritmo e il silenzio prevarrà, il Cuore sarà perduto."
+
+
+6 volte segui la danza settimo battito
