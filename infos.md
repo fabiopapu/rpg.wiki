@@ -78,3 +78,44 @@ Fissare il Primo Incontro tra la Taverna e Varlo
 – Quando Thalia è assente o occupata, organizza un incontro con un membro della nostra gang in una delle stanze private. Questo servirà da test per vedere quanto controllo hai realmente. Se qualcuno fa domande, digli che è un nuovo cliente importante.
 Queste sono solo le prime mosse, Lia. Se riuscirai a portarle a termine, Thalia comincerà a perdere il controllo senza neanche accorgersene, e noi saremo pronti ad agire al tuo fianco. Non fallire, o pagherai le conseguenze.
 Varlo
+
+
+VARLO CERCA UN ARMA IN POSSESSO DEGLI ASCETICI
+
+
+madama talia taverna rossa
+
+erior
+
+
+LIA - giovane fresca capelli rossi--- sta con belmo
+
+   aveva chiesto 
+  ragazza rifiugio--vitto alloggio -sparita fare finta..
+
+
+LIRA LA TIPA SCOMPARSA
+
+
+
+clelia-aedan
+mora occhi scuri
+mercato nero gente incazzata con rask
+scomapiono orfani
+da borgo basso
+gli ascetici li ospitano
+gli danno lavori nella guardia quelli che vengono portati a borgo alto
+jarek-maeve si fida di lui
+creature infilate in città
+
+
+POESIA
+
+Dal grembo scuro giunge il fragile germoglio,"
+"Il germoglio maturato nutre il calore che brama e consuma."
+"Dove il calore si spegne, la fredda forza nasce lucente,"
+"E nel riflesso del freddo, scorre il limpido velo."
+"Il velo si disperde, perdendo se stesso nell'assenza."
+"Nel cerchio invisibile, ciò che si disperde ritorna."
+"Per sei volte segui la danza, e nel settimo battito, il cuore troverà la sua luce."
+"Spezza il ritmo e il silenzio prevarrà, il Cuore sarà perduto."
