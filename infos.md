@@ -35,3 +35,28 @@ L'Ordine degli Ascetici è un'organizzazione di guaritori che non segue alcuna d
 Mercato Nero (Bazar)
 
 Il Bazar è un mercato clandestino situato nel quartiere malfamato di Kentaroth. Questo mercato offre beni di dubbia provenienza, come oggetti rubati, strumenti alchemici rari, veleni e talismani proibiti. Le bancarelle sono gestite da mercanti ombrosi, alcuni dei quali si nascondono dietro maschere o cappucci. Al bazar si possono trovare anche oggetti arcani e artefatti venduti illegalmente. Il luogo è vigilato dalla malavita locale, che ne garantisce la segretezza e protegge i mercanti dagli occhi delle autorità. Il Bazar è un luogo pericoloso ma indispensabile per chi cerca beni rari e informazioni nascoste.
+
+
+Rask 'Il Macellaio' Feron
+
+Descrizione 
+Rask è una presenza imponente e quasi bestiale, un uomo segnato dalla brutalità della vita. La sua pelle rugosa, incisa da cicatrici profonde, racconta storie di scontri e punizioni inflitte. Con le braccia possenti e tatuate, sembra portare con sé il peso delle sue colpe, che tenta invano di affogare nell’alcol. Un occhio permanentemente gonfio gli conferisce un aspetto ancora più intimidatorio, e il suo grembiule di cuoio – annerito e logoro – è il simbolo di una vita fatta di violenza e intimidazione. Quando si avvicina, l’aria stessa sembra farsi pesante, e il silenzio cala tra chiunque abbia mai sentito raccontare le sue imprese spietate.
+Racket di Estorsione e Protezione
+Attività: Rask gestisce un’operazione di estorsione per protezione. Impone “tasse di protezione” ai mercanti e agli abitanti dei quartieri più poveri, garantendo che nessun danno venga loro inflitto… a meno che non rifiutino di pagare. Le sue tattiche violente e intimidatorie lo rendono il volto perfetto per questo lavoro.
+Reputazione: Nei bassifondi, il suo nome è sinonimo di terrore. Gli abitanti parlano di lui sottovoce, consapevoli che opporsi significherebbe esporsi alla sua brutalità e perdere tutto ciò che possiedono.
+Varlo 'Il Serpente' Dellin
+
+
+Descrizione 
+Varlo è il contrario di Rask, sebbene non meno pericoloso. Asciutto e cerebrale, porta un’aura di calma apparente, un contrasto inquietante con la sua mente astuta. Il suo viso affilato, coperto da occhiali sottili macchiati di inchiostro, e i suoi abiti modesti, puliti fino all’eccesso, rivelano l’uomo dietro la maschera: un ex avvocato con un cuore ormai indurito dalla vendetta. Parla con una freddezza tagliente e una sottile ironia, senza mai mostrare scrupoli nel manipolare o distruggere chiunque ostacoli i suoi piani. Nei bassifondi, la sua reputazione è quella di un burattinaio crudele, il “finanziere” della disperazione. La sua presenza è come il veleno, silenziosa e letale, insinuandosi nelle vite dei disperati fino a ridurli in schiavitù.
+Rete di Debiti e “Scommesse Sicure” nei Quartieri Poveri
+Descrizione dell'Attività: Varlo gestisce una rete di “scommesse sicure” e debiti nei bassifondi, attirando i disperati con promesse di vincite facili. Utilizzando metodi ingannevoli e manipolativi, Varlo crea un circolo vizioso in cui i poveri si indebitano pesantemente, rendendosi così vulnerabili al suo controllo.
+Reputazione: Varlo è conosciuto come una sorta di “finanziere” dei bassifondi, e molti dei disperati che frequentano le sue scommesse finiscono sotto il suo giogo. I quartieri poveri temono la sua rete, sapendo che Varlo può distruggere la vita di chiunque cada nella sua trappola, senza possibilità di fuga.
+Brumir
+
+Descrizione: Brumir è una presenza che si mescola all'ombra, un volto che sembra scolpito dai venti freddi della strada e dalla durezza delle vite al margine. Non è bello da guardare; il suo viso è segnato, scavato, quasi come una mappa di storie oscure e battaglie perse. È conosciuto come l’“uomo delle cose fatte”, non perché agisca per puro dovere, ma perché il suo destino sembra scritto nelle ombre che frequenta. Non c’è lavoro che consideri troppo sporco, nessun compito che trovi inaccettabile; ciò che deve essere fatto, lui lo fa, senza questioni, senza esitazioni.
+
+La sua ambiguità lo rende un enigma; non è malvagio, né particolarmente virtuoso, ma c'è qualcosa di profondamente inquietante nei suoi occhi piccoli e scuri, che vedono più di quanto lascino intendere. Parla poco, e quel poco che dice sembra provenire da un uomo che conosce troppe verità nascoste. Ogni sguardo, ogni parola appare calcolata, quasi come se si muovesse su un terreno scivoloso che solo lui sa come attraversare.
+
+In fondo, Brumir sembra vivere al di là del bene e del male. È il tipo di persona che agisce, non perché crede in una causa, ma perché il mondo ha bisogno di uomini come lui, quelli che scivolano tra le pieghe della legge e delle regole morali.
+Reputazione:  Lo chiamano per i compiti che altri temono, e lui accetta con un mezzo sorriso e uno sguardo vuoto, perché nel suo mondo, fare ciò che va fatto è semplicemente la regola.
