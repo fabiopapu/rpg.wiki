@@ -60,3 +60,20 @@ La sua ambiguità lo rende un enigma; non è malvagio, né particolarmente virtu
 
 In fondo, Brumir sembra vivere al di là del bene e del male. È il tipo di persona che agisce, non perché crede in una causa, ma perché il mondo ha bisogno di uomini come lui, quelli che scivolano tra le pieghe della legge e delle regole morali.
 Reputazione:  Lo chiamano per i compiti che altri temono, e lui accetta con un mezzo sorriso e uno sguardo vuoto, perché nel suo mondo, fare ciò che va fatto è semplicemente la regola.
+
+
+LETTERA
+
+Lia,
+Se sei davvero decisa a diventare la nuova matrona della Taverna Rossa, ecco le prime mosse da compiere. Segui queste istruzioni senza errori, e avrai il nostro supporto.
+Limitare l’Accesso ai Fedeli di Thalia
+– Identifica i clienti più leali a Thalia, quelli che riportano a lei ogni cosa o che hanno legami stretti con la sua cerchia. Falli attendere più a lungo o trovali dei “difetti” per renderli meno graditi alla Taverna. Più si allontanano da lei, meno supporto avrà.
+Modificare le Entrate nei Registri
+– Inizia a registrare parte delle entrate della Taverna come “spese non dichiarate”. Dovrai dirottare una percentuale dei profitti verso un fondo segreto. Questo fondo servirà a mantenere i nostri uomini pronti per quando sarà il momento di fare la nostra mossa.
+Creare una Falsa Crisi di Rifornimenti
+– Crea delle “interferenze” con i fornitori abituali. Fai sembrare che gli ordini di vino e cibo siano in ritardo o di scarsa qualità, in modo che la reputazione della Taverna ne risenta. Ciò indebolirà la posizione di Thalia agli occhi dei clienti.
+Avvicinare le Giovani Reclute
+– Trova le nuove reclute, quelle più ambiziose o insoddisfatte, e comincia a influenzarle. Falle dubitare della lealtà di Thalia e convincile che, sotto la tua guida, avranno maggiori opportunità e protezione.
+Fissare il Primo Incontro tra la Taverna e Varlo
+– Quando Thalia è assente o occupata, organizza un incontro con un membro della nostra gang in una delle stanze private. Questo servirà da test per vedere quanto controllo hai realmente. Se qualcuno fa domande, digli che è un nuovo cliente importante.
+Queste sono solo le prime mosse, Lia. Se riuscirai a portarle a termine, Thalia comincerà a perdere il controllo senza neanche accorgersene, e noi saremo pronti ad agire 
