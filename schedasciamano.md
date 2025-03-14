@@ -46,6 +46,8 @@ Neofita: L'incantatore è in grado di vedere al buio come se fosse giorno. L'inc
 
 Pratico: L'incantatore può spostare la propria ombra in qualsiasi direzione, anche opposta alla sua posizione, entro un'area di 10 metri. Può farla camminare e compiere azioni differenti da quelle del personaggio, come gesticolare con le dita. Tuttavia, l'ombra non può interagire con oggetti materiali. Inoltre, può manipolare l'ombra proiettata dagli oggetti, intensificandola ed espandendola fino a 2 metri in qualsiasi direzione. 
 
+Esperto: L'ombra dell'incantatore, pur rimanendo proiettata, diventa tangibile e può compiere azioni fisiche, spostandosi entro un'area di 10 metri. Questo significa che l'ombra può interagire con il piano materiale o addirittura attaccare un avversario. Sebbene non possa lanciare incantesimi, se l'ombra impugna una spada, può attaccare come se fosse l'incantatore. Può anche afferrare e stringere oggetti, trasportandoli per nasconderli al nemico. Se l'ombra svanisce a causa di una fonte di luce, gli oggetti cadono a terra e tornano visibili. Inoltre, l'incantatore può teletrasportarsi istantaneamente esattamente dove si trova la sua ombra, ovunque essa si trovi o ovunque l'abbia spostata.
+
 DIVINAZIONE
 
 Neofita: L’incantatore sviluppa un senso extrasensoriale che gli permette di percepire la presenza di creature senzienti e non senzienti entro un raggio di 10 metri per le successive otto ore. Questa abilità funziona anche durante il sonno, fornendogli una percezione istintiva del numero esatto di esseri presenti nei dintorni. Tuttavia, le informazioni ricevute sono frammentarie: non può distinguere la natura delle creature, né le loro intenzioni. 
