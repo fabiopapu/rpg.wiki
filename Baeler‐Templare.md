@@ -18,6 +18,12 @@ Neofita: Il personaggio è in grado di bloccare emorragie interne ed esterne
 
 Pratico: Il personaggio è in grado di utilizzare unguenti e bacche per curare sintomi lievi (recupero di +5d10 punti ferita)
 
+MEDITAZIONE
+
+Neofita: Pregando una volta al giorno, il personaggio sconfigge parzialmente la sete, la fame e ripristina metà della stanchezza perduta, oltre ciò recupera i punti ferita tre volte più velocemente rispetto al normale 
+
+Pratico: Pregando un ora al giorno l’incantatore sconfigge la fame e la sete per 24 ore e chi si trova vicino a lui recupera metà della stanchezza perduta e 6D10 punti ferita, anche se in quel momento gli alleati sono indaffarati basta che si trovano a una distanza di 20 metri per sortire gli effetti della preghiera.
+
 
 
 
