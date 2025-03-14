@@ -31,7 +31,8 @@ trovarsi entro tre metri dal personaggio e nel suo campo visivo.
 
 Pratico:Il personaggio è in grado di ipnotizzare più soggetti contemporaneamente, entro il suo campo 
 visivo, per alcuni secondi, giusto il tempo necessario per garantirsi la fuga.
- SCASSINARE
+ 
+SCASSINARE
 
  Neofita: Il personaggio è in grado di aprire serrature semplici in meno di 30 secondi, anche con 
 strumenti improvvisati come un coltello o una spilla. Non è necessario tirare dadi per l'azione, a meno 
