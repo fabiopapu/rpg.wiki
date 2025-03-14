@@ -8,6 +8,8 @@ Neofita: Il personaggio possiede una conoscenza di base delle armi da tiro e una
 
 Pratico: Elimina sempre un dado malus per le coperture utilizzate dall’avversario, se il dado malus non è applicato sfrutta la regola del vantaggio. Inoltre può scagliare frecce in movimento o a cavallo senza subire penalità, può muoversi avanti o indietro allo stesso modo quando è a piedi. Il guardiano dei boschi, lo scout e la canaglia possono scagliare due frecce da un arco (non balestra) su uno o due avversari distinti. In caso di successo parziale una freccia viene sprecata mentre l’altra va a segno. Il margine di successo è lo stesso perché l’attacco è uno soltanto, ma i danni si tirano separatamente per entrambe le frecce se scagliate su due avversari distinte, invece se sullo stesso si aggiungono +2D10 al danno.
 
+Esperto: raddoppia la gittata delle armi  i punti armatura degli avversari si abbassano di 1 per la mira precisa anche sulle protezioni naturali o le armature a scaglie mobili o cotte di maglia, vale sia per archi che per balestre. Il guardiano dei boschi può incoccare un tris di frecce, le regole solo le stesso che per l’ambo di frecce, ma se ne scaglia due contro un avversario calcola +2D10 al danno, mentre se le scaglia tutte e tre su un singolo avversario aggiunge +3D10 al danno
+
 
 SOPRAVVIVENZA
 
