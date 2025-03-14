@@ -24,3 +24,10 @@ Pratico: Il personaggio acquisisce la capacità di essere ambidestro, consentend
 Attacco su un singolo nemico: se entrambi i colpi riescono, il danno si arricchisce di un bonus di +2D10 oltre al danno base (M.S.). In caso di successo parziale, uno dei colpi potrebbe andare a segno mentre l'altro potrebbe essere parato o schivato, a discrezione del Narratore.
 Attacco su due nemici diversi: si calcolano i danni separatamente per ciascun bersaglio.
 Inoltre, il personaggio è in grado di lanciare coltelli con precisione fino a 20 metri e giavellotti o lance fino a 80 metri, mantenendo i danni standard delle armi utilizzate.
+
+
+PREDATORE
+
+Neofita: E’ in grado di comprendere la mossa dell’avversario in anticipo questo gli consente di avere sempre un vantaggio in combattimento
+
+Pratico: Può intervenire in combattimento e anticipare fino a tre nemici in un unico turno senza subire penalità, deve condurre l’attacco su tre nemici diversi non tre attacchi sullo stesso soggetto e può farlo in un area di 10 metri intorno a lui sia che i nemici si trovino di fronte o alle spalle. Se il risultato è parziale ne colpisce solo uno o un paio e il terzo va a vuoto o rischia di essere contrattacato, decisione dipende dal Narratore. Se invece fallisce il primo non va in porto e dipende dalla situazione e da come sono messi gli alleati
