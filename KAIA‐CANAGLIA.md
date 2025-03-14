@@ -1,6 +1,7 @@
 ![](https://github.com/fabiopapu/rpg/blob/main/kaiacanaglia.jpg)
 
 ACROBAZIA
+
  Neofita: Il personaggio può saltare con slancio senza subire penalità (a meno che queste non siano determinate da altri 
 fattori) fino a un altezza di 2 metri. Può fare salti con capriola ed è anche più veloce a muoversi e a schivare con riflessi 
 sempre pronti
