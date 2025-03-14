@@ -1,5 +1,12 @@
 ![](https://fabiopapu.github.io/rpg/roland-ranger.jpg)
 
+
+ARMI BIANCHE
+
+Neofita: Il personaggio è in grado di utilizzare con facilità le armi da taglio, eliminando il malus per la mancanza di competenza nel tipo di arma impugnata. Tuttavia, i personaggi appartenenti a classi specifiche (il Combattente, il Guerriero Runico, il Garù, l’Argoniano e il Templare) possono utilizzare anche armi generiche, armi ad asta e armi da impatto senza penalità. Se il personaggio padroneggia esclusivamente le armi da taglio, l’uso di armi di altro tipo (come armi da impatto, da tiro o di altra natura) comporta un malus automatico di +1D6 ai tiri, riflettendo la scarsa dimestichezza con tali strumenti.
+
+Pratico: Il personaggio acquisisce la capacità di essere ambidestro, consentendogli di impugnare due armi di taglia media (ad esempio, due spade). Può utilizzare entrambe le armi nello stesso turno, scegliendo di colpire un singolo nemico o due nemici distinti. • Attacco su un singolo nemico: se entrambi i colpi riescono, il danno si arricchisce di un bonus di +2D10 oltre al danno base (M.S.). In caso di successo parziale, uno dei colpi potrebbe andare a segno mentre l'altro potrebbe essere parato o schivato, a discrezione del Narratore. • Attacco su due nemici diversi: si calcolano i danni separatamente per ciascun bersaglio. Inoltre, il personaggio è in grado di lanciare coltelli con precisione fino a 20 metri e giavellotti o lance fino a 80 metri, mantenendo i danni standard delle armi utilizzate.
+
 ARMI DA TIRO
 
 La balestra richiede manualità mentre spesso gli archi richiedono tiri sull’atletica.
