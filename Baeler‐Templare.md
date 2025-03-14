@@ -27,6 +27,3 @@ Pratico: Pregando un ora al giorno l’incantatore sconfigge la fame e la sete p
 
 
 
-PROTEZIONE E PREGHIERA
-
-Neofita: Pregando una volta al giorno, il personaggio sconfigge parzialmente la sete, la fame e ripristina metà della stanchezza perduta, oltre ciò recupera i punti ferita tre volte più velocemente rispetto al normale 
