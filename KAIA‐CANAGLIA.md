@@ -8,6 +8,7 @@ sempre pronti
 Pratico: Il personaggio può rimanere in equilibrio e camminare su superfici sottili senza subire penalità a meno che queste non siano determinate da altri fattori.
 
  ARMI BIANCHE
+
  Neofita: Il personaggio è in grado di utilizzare con facilità le armi da taglio, eliminando il malus per la mancanza di 
 competenza nel tipo di arma impugnata. Tuttavia, i personaggi appartenenti a classi specifiche (il Combattente, il 
 Guerriero Runico, il Garù, l’Argoniano e il Templare) possono utilizzare anche armi generiche, armi ad asta e armi da 
@@ -18,6 +19,7 @@ strumenti.
 
 
  BORSEGGIO
+
  Neofita: Il giocatore è in grado di creare una distrazione per borseggiare un singolo bersaglio senza che se ne accorga, 
 guadagnando un vantaggio. Può borseggiare solo oggetti di piccole dimensioni, come borselli o oggetti visibili 
 appartenenti al vestiario, ma non oggetti custoditi in tasche interne, mantelli o simili. Se tenta di borseggiare oggetti 
@@ -36,6 +38,7 @@ pericolo o debba lavorare con estrema velocità. La sua destrezza e intuizione g
 comuni con facilità, senza troppi fronzoli.
 
  SPIA
+
  Neofita: Il personaggio è in grado di leggere il labiale, anche se non sente ciò che viene detto, ed è capace di decifrare il 
 linguaggio del corpo, attraverso espressioni, gesti, ecc.
 
