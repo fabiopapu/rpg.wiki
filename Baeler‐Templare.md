@@ -1,0 +1,1 @@
+![](https://fabiopapu.github.io/rpg/baeler-templare.jpg)
