@@ -29,3 +29,9 @@ Neofita: L’incantatore è in grado di ottenere una singola risposta veritiera 
 
 Pratico: L’incantatore è in grado di amplificare e triplicare un tipo di emozione o uno stato emotivo provato da un soggetto. Il soggetto deve già provare quel tipo di emozione o l’incantesimo non ha effetto (es paura, invidia, gelosia, odio, rabbia ecc
 
+TELECINESI
+
+Neofita: L’incantatore è in grado di attirare o di spostare in un area di 8 metri entro il suo campo visuale oggetti di piccole dimensioni, circa 30x30cm cubi, può anche far scattare leve o meccanismi a distanza purché siano leggeri. L’incantatore è inoltre in grado di far scattare serrature semplici non magiche e non complesse senza l’utilizzo di grimardelli. Se il tiro fallisce non può ripeterlo, l’incantesimo si esaurisce per almeno 2 ore.
+
+Pratico: L’incantatore è in grado di far muovere oggetti modificandone il comportamento, ma non la forma ne la struttura, es può tendere una corda e farla alzare verso l’alto come se qualcosa o qualcuno la mantenesse, può far scattare una serratura, può piegare oggetti di piccole dimensioni che possono facilmente essere piegati esercitando pressione con un dito o con la mano. L’incantatore è inoltre in grado di esercitare entro un area di 10 metri dal suo campo visivo una pressione verticale o orizzontale su cose o oggetti pari al peso del suo corpo, non può farlo su entità organiche.
+
