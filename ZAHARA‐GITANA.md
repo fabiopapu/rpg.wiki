@@ -1,4 +1,4 @@
-[![](zhara-gitana.jpg)](https://fabiopapu.github.io/rpg/zhara-gitana.jpg)
+![](https://fabiopapu.github.io/rpg/zhara-gitana.jpg)
 
 ARMI BIANCHE
 
