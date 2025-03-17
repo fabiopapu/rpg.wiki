@@ -28,6 +28,11 @@ Neofita: Non ti limiti a inseguire la tua preda: la senti, la percepisci, la ann
 
 Pratico: I tuoi sensi sono ormai affinati oltre il naturale. Riesci a percepire il calore delle creature intorno a te, come se vedessi attraverso una lente a infrarossi. Questo ti permette di individuare nemici nascosti, persino attraverso pareti sottili, entro un raggio di 20 metri. Nulla sfugge alla tua vista quando sei in caccia.
 
+FURTIVITA’
+
+Neofita: Il personaggio si muove con agilità e attenzione, imparando a disinnescare la propria presenza sonora. Può sciogliere nodi e legature semplici senza bisogno di tiri, impiegando circa 10 minuti. Ottiene sempre un vantaggio quando tenta di muoversi silenziosamente, anche su superfici difficili come foglie secche o rami spezzati.
+
+
 MIMETIZZAZIONE
 
 Neofita: Il personaggio ottiene sempre un vantaggio per nascondersi quando si trova in natura e sfrutta un elemento naturale, ad esempio un albero una roccia, un cespuglio
@@ -38,5 +43,10 @@ TIRATORE SCELTO
 
 Neofita: Fattori avversi, dati dal clima, dal vento o altri fenomeni naturali non incidono negativamente sul tiro, il personaggio scarta un dado malus se applicato, anche in condizioni di scarsa visibilità
 
-Pratico: Puoi far rimbalzare la freccia su un muro fingendo di aver sbagliato mira e direzionarla su un avversario o su un oggetto nelle vicinanze. Può essere combinata con altre abilità, ad esempio ambo di frecce ecc-
+Pratico: Puoi far rimbalzare la freccia su un muro fingendo di aver sbagliato mira e direzionarla su un avversario o su un oggetto nelle vicinanze. Può essere combinata con altre abilità, ad esempio ambo di frecce ecc
+
+
+SOPRAVVIVENZA
+
+Neofita: Il personaggio è in grado di accendere facilmente fuochi utilizzando materiali come legna secca, pietre, corde o spaghi. Riesce a rintracciare facilmente animali individuandone le tracce e sa orientarsi perfettamente nelle terre selvagge, distinguendo i punti cardinali e identificando la propria posizione. È inoltre in grado di riconoscere fonti di acqua potabile e distinguere piante velenose da quelle commestibili.
 
