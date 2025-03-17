@@ -22,6 +22,12 @@ Neofita: Il giocatore ha una conoscenza di base delle piante, degli alberi e del
 
 Pratico: Il giocatore è in grado di identificare erbe e bacche curative, nonché quelle velenose, conoscendone le proprietà. Possiede una conoscenza approfondita dei funghi, comprese le varietà psicotrope. Inoltre, sa preparare infusi capaci di alleviare la fame e la stanchezza per qualche ora.
 
+CACCIATORE DI TAGLIE
+
+Neofita: Non ti limiti a inseguire la tua preda: la senti, la percepisci, la annusi nell'aria. Una volta entrato in contatto con un bersaglio, il suo odore ti rimane impresso come un marchio invisibile. Anche se tenta di nascondersi, riesci a riconoscere la sua traccia olfattiva fino a una settimana dopo in luoghi dove ha sostato a lungo. Perfino la paura e il sudore del nemico ti raccontano la sua storia.
+
+Pratico: I tuoi sensi sono ormai affinati oltre il naturale. Riesci a percepire il calore delle creature intorno a te, come se vedessi attraverso una lente a infrarossi. Questo ti permette di individuare nemici nascosti, persino attraverso pareti sottili, entro un raggio di 20 metri. Nulla sfugge alla tua vista quando sei in caccia.
+
 MIMETIZZAZIONE
 
 Neofita: Il personaggio ottiene sempre un vantaggio per nascondersi quando si trova in natura e sfrutta un elemento naturale, ad esempio un albero una roccia, un cespuglio
